@@ -291,7 +291,7 @@ body {
 
 
 
-/* Responsive Design */
+/* Responsive Design For Tab Size */
 @media screen and (max-width: 992px) {
     .header-container {
         margin: 100px auto 300px;
@@ -302,7 +302,12 @@ body {
     }
 }
 
+/* Responsive Design For Mobile Size */
 @media screen and (max-width: 576px) {
+    .header-content h1 {
+        font-size: 3.5rem;
+    }
+
     .pyc-container {
         flex-direction: column;
         height: 400px;
@@ -314,5 +319,25 @@ body {
 
     .header-image img {
         width: 300px;
+    }
+
+    .p-size {
+        display: inline-flex;
+        flex-direction: column;
+    }
+
+    .get-btn {
+        margin-top: -70px;
+        margin-left: 0 !important;
+        margin-bottom: 100px;
+    }
+
+    .a-l-profile .img i {
+        bottom: 15%;
+        right: 25%;
+    }
+
+    .about-left .a-l-content {
+        padding: 50px 20px;
     }
 }

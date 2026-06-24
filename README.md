@@ -9,14 +9,14 @@ A clean, modern, and fully responsive portfolio website template — built with 
 [![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
 [![Responsive](https://img.shields.io/badge/Responsive-Design-success?style=for-the-badge)](#-responsive-design)
 
-[Live Demo]() · [GitHub](https://github.com/dipu-ray) · [LinkedIn](https://www.linkedin.com/in/dipu-ray/)
+[Live Demo](https://dipu-ray.github.io/bootstrap-portfolio-template/) · [GitHub](https://github.com/dipu-ray) · [LinkedIn](https://www.linkedin.com/in/dipu-ray/)
 
 </div>
 
 ---
 
 **Started:** 04 May, 2026  
-**Last Updated:** 24 June, 2026  
+**Last Updated:** 25 June, 2026  
 **Author:** Dipu Ray
 
 ---
